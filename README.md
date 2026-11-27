@@ -8,4 +8,4 @@
 
 ### Used for
 - Crypto
-- Pairing problems, combinatorical problems.
+- Pairing problems and other combinatorical problems.
