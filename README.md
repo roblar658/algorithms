@@ -1,5 +1,7 @@
 ## Dijikstra through prime
-Antatt orginal ide bak dijikstra
+Antatt orginal ide bak dijikstra.
+
+Prims algoritme ble laget i 1930 gjennom Jarník, V. (1930). O jistém problému minimálním [On a certain minimal problem]. Práce Moravské přírodovědecké společnosti, 6(4), 57–63.
 
 <img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/d3a3c733-8c71-44bf-a224-32ab4fe98c03" />
 
