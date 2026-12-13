@@ -1,5 +1,5 @@
-## Dijikstra through prime
-Antatt orginal ide bak dijikstra.
+## Dijikstra through Prims/Jarník's 
+Antatt orginal ide bak dijikstra algoritme
 
 Prims/Jarník's  algoritme ble laget i 1930 gjennom Jarník, V. (1930). O jistém problému minimálním [On a certain minimal problem]. Práce Moravské přírodovědecké společnosti, 6(4), 57–63.
 
