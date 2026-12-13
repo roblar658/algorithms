@@ -1,4 +1,4 @@
-## Dijikstra through Prims/Jarník's algorithm (from 1930)
+## Dijikstra through Prims/Jarník's algorithm
 Assumed idea behind dijikstra algorithm
 
 
